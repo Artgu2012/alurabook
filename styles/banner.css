@@ -1,0 +1,54 @@
+.banner{
+    background:var(--gradiente);
+    color:#ffffff;
+    font-family:var(--fonte-principal);
+    padding:1rem;
+    text-align: center;
+}
+
+.banner__titulo{
+    font-size:18px;
+    font-weight: 700;
+    padding:5%;
+}
+
+.banner__texto{
+    font-size:1rem;
+    font-weight: 500;
+    padding:3%
+}
+
+.banner__pesquisa{
+    border-radius: 16px;
+    width: 100%;
+    border:#ffffff solid 1px;
+    background: transparent;
+    padding: 1rem;
+}
+
+.banner__pesquisa::placeholder{
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    text-align: center;
+    background: url(../img/Vector\ \(1\).svg) no-repeat;
+    background-position: 1rem;
+    color:#ffffff;
+}
+
+@media screen and (min-width:1024px){
+    .banner__titulo{
+        font-size:36px;
+    }
+    .banner__pesquisa{
+        width: 40%;
+    }
+}
+
+@media screen and (min-width:1728px){
+    .banner__titulo{
+        padding:.5rem;
+    }
+    .banner__texto{
+        padding:1rem
+    }
+}

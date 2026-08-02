@@ -1,0 +1,55 @@
+.email{
+    background-color: #ffffff;
+    padding:1rem;
+}
+
+.email__titulo{
+    font-family: var(--fonte-principal);
+    font-weight: 600;
+    padding:1rem 0;
+}
+
+.email__texto{
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+}
+
+.email__email{
+    border:1px solid;
+    border-radius: 20px;
+    width: 90%;
+    margin: 1rem;
+    padding: 0.5rem 0;
+}
+
+.email__email::placeholder{
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    background: url(../img/Email.svg) no-repeat;
+    padding-left:2rem;
+}
+
+@media screen and (min-width:1024px){
+    .email{
+        display:flex;
+    }
+    .email__email{
+        width:40%;
+    }
+    .email__titulo{
+        font-size: 24px;
+    }
+    .email__div{
+        margin-right: 2rem;
+    }
+}
+
+@media screen and (min-width:1728px){
+    .email{
+        padding:1.5rem 30vw;
+    }
+    .email__email{
+        height:30px;
+        margin:1rem 0;
+    }
+}

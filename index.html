@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./styles/style.css">
+        <link rel="stylesheet" href="./styles/reset.css">
+        <link rel="stylesheet" href="./styles/header.css">
+        <link rel="stylesheet" href="./styles/banner.css">
+        <link rel="stylesheet" href="./styles/carrosel.css">
+        <link rel="stylesheet" href="./styles/topicos.css">
+        <link rel="stylesheet" href="./styles/email.css">
+        <link rel="stylesheet" href="./styles/rodape.css">
+        <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+    </head>
+    <body>
+        <header class="cabecalho">
+            <div class="cabecalho__conteudo">
+                <input type="checkbox" id="menu" class="cabecalho__conteudo__click">
+              <label for="menu" class="cabecalho__rotulo">
+                <span class="cabecalho__conteudo__menu"></span>
+              </label>
+              <ul class="cabecalho__lista">
+                <li class="cabecalho__conteudo__lista__titulo">categorias</li>
+                <li class="cabecalho__conteudo__lista__item">
+                    <a href="#" class="cabecalho__link">Front-end</a>
+                </li>
+                <li class="cabecalho__conteudo__lista__item">
+                    <a href="#" class="cabecalho__link">Infraestrutura</a>
+                </li>
+                <li class="cabecalho__conteudo__lista__item">
+                    <a href="#" class="cabecalho__link">Bussiness</a>
+                </li>
+                <li class="cabecalho__conteudo__lista__item">
+                    <a href="#" class="cabecalho__link">Design e UX</a>
+                </li>
+              </ul>
+                <img src="./img/Logo.svg" alt="img logo" class="cabecalho__conteudo__logo">
+                <h1 class="cabecalho__titulo"><strong class="cabecalho__negrito">Alura</strong>books</h1>
+            </div>
+            <ul class="opcoes">
+                <input type="checkbox" id="opcoes__titulo" class="opcoes__click">
+                <label for="opcoes__titulo" class="opcoes__rotulo">
+                <li class="opcoes__item">CATEGORIAS</li>
+                </label>
+                <ul class="cabecalho__lista">
+                <li class="cabecalho__conteudo__lista__item">
+                    <a href="#" class="cabecalho__link">Front-end</a>
+                </li>
+                <li class="cabecalho__conteudo__lista__item">
+                    <a href="#" class="cabecalho__link">Infraestrutura</a>
+                </li>
+                <li class="cabecalho__conteudo__lista__item">
+                    <a href="#" class="cabecalho__link">Bussiness</a>
+                </li>
+                <li class="cabecalho__conteudo__lista__item">
+                    <a href="#" class="cabecalho__link">Design e UX</a>
+                </li>
+              </ul>
+                <li class="opcoes__item"><a href="#" class="opcoes__link">FAVORITOS</a> </li>
+                <li class="opcoes__item"><a href="#" class="opcoes__link">MINHA ESTANTE</a> </li>
+            </ul>
+            <div class="cabecalho__conteudo">
+                <a href="#"><img src="./img/Favoritos.svg" class="cabecalho__conteudo__favoritos favs"></a>
+                <a href="#" class="cabecalho__link">
+                     <img src="./img/Sacola (1).svg" class="cabecalho__conteudo__sacola">
+                     <a href="#" class="cabecalho__link__texto">Minha sacola</a>
+                </a>
+                <a href="#" class="cabecalho__link">
+                     <img src="./img/Vector.svg"class="cabecalho__conteudo__usuario">
+                     <a href="#" class="cabecalho__link__texto">Usuario</a>
+                    </a>
+            </div>
+        </header>
+        <section class="banner">
+            <h2 class="banner__titulo">Já sabe por onde começar?</h2>
+            <p class="banner__texto">Encontre em nossa estante o que precisa para seu desenvolvimento!</p>
+            <input type="search" class="banner__pesquisa" placeholder="Qual será sua próxima leitura?">
+        </section>
+        <section class="carrosel">
+            <h2 class="carrosel__titulo">NOVOS LANÇAMENTOS</h2>
+            <div class="carrossel__div">
+            <!-- Slider main container -->
+    <div class="swiper">
+    <!-- Additional required wrapper -->
+    <!-- If we need pagination -->
+    <div class="swiper-pagination"></div>
+
+    <div class="swiper-wrapper">
+    <!-- Slides -->
+    <div class="swiper-slide"><img src="./img/ApacheKafka.svg"> </div>
+    <div class="swiper-slide"><img src="./img/Guia Front-end.svg"> </div>
+    <div class="swiper-slide"><img src="./img/ReactNative.svg"> </div>
+    <div class="swiper-slide"><img src="./img/Liderança.svg"> </div>
+  </div>
+
+  <!-- If we need navigation buttons -->
+  <div class="swiper-button-prev"></div>
+  <div class="swiper-button-next"></div>
+
+</div>
+        <div class="card">
+            <div class="card__descricao">
+                <div class="descricao">
+                    <h3 class="descricao__titulo">
+                        Talvez você também se interesse por...</h3>
+                    <h2 class="descricao__descricao">Angular e Firebase</h2>
+                    <p class="descricao__texto">Construindo uma aplicação integrada com a plataforma do Google.</p>
+                </div>
+                <img src="./img/Perfil-escritora 2.svg" class="descricao__imagem">
+            </div> 
+            <div class="botoes__links">
+                <ul class="lista__botoes">
+                    <li class="botoes__imagem"><img src="./img/Sacola (1).svg"> </li>
+                    <li class="botoes__imagem"><img src="./img/Favoritos.svg">  </li>
+                </ul>
+                <a href="#" class="botao__link">saiba mais</a> 
+            </div>
+        </div>
+        </div>     
+        </div>
+        </script>
+
+        <section class="carrosel">
+            <h2 class="carrosel__titulo">MAIS VENDIDOS</h2>
+            <div class="carrossel__div">
+             <!-- Slider main container -->
+            
+    <div class="swiper">
+    <!-- Additional required wrapper -->
+    <!-- If we need pagination -->
+    <div class="swiper-pagination"></div>
+    <div class="swiper-wrapper">
+    <!-- Slides -->
+    <div class="swiper-slide"><img src="./img/Arquitetura.svg"> </div>
+    <div class="swiper-slide"><img src="./img/Nodejs.svg"> </div>
+    <div class="swiper-slide"><img src="./img/Javascript.svg"> </div>
+    <div class="swiper-slide"><img src="./img/ReactNative.svg"> </div>
+    <div class="swiper-slide"><img src="./img/UX.svg"> </div>
+  </div>
+  <!-- If we need navigation buttons -->
+  <div class="swiper-button-prev"></div>
+  <div class="swiper-button-next"></div>
+  </div>
+       <div class="card">
+        <div class="card__descricao">
+            <div class="descricao">
+                <img src="./img/Estrelinhas.svg" class="descricao__imagem">
+                <h3 class="descricao__titulo">
+                    Autora do Mês
+                </h3>
+                <h2 class="descricao__descricao">
+                    Juliana Agarikof
+                </h2>
+                <p class="descricao__texto">
+                    Analista de sistemas e escritora, Juliana é especialista em Front-End. 
+                </p>
+            
+            </div>
+            <img src="./img/Perfil-escritora 1.svg" class="card__imagem">
+        </div>
+        <div class="botoes__links">
+            <ul class="lista__botoes">
+            <a href="#" class="botao__imagem"><img src="./img/Sacola.svg"> </a>
+            <a href="#" class="botao__imagem"><img src="./img/Favoritos.svg"> </a>
+            </ul>
+            <a href="#" class="botao__link">Saiba mais</a>
+        </div>
+        </div>
+        </div>
+        </div>
+        </section>
+        <section class="topicos">
+            <h2 class="topicos__titulo">TOPICOS VISITADOS RECENTEMENTE</h2>
+            <ul class="topicos__lista">
+                <li class="topicos__lista__item">
+                    <a href="#" class="topicos__lista__item__itens">Android</a>
+                </li>
+                <li class="topicos__lista__item">
+                    <a href="#" class="topicos__lista__item__itens">marketing digital</a>
+                </li>
+                <li class="topicos__lista__item">
+                    <a href="#" class="topicos__lista__item__itens">Agile</a>
+                </li>
+                <li class="topicos__lista__item">
+                    <a href="#" class="topicos__lista__item__itens">Startups</a>
+                </li>
+                <li class="topicos__lista__item">
+                    <a href="#" class="topicos__lista__item__itens">HTML & CSS</a>
+                </li>
+                <li class="topicos__lista__item">
+                    <a href="#" class="topicos__lista__item__itens">Pithon</a>
+                </li>
+                <li class="topicos__lista__item">
+                    <a href="#" class="topicos__lista__item__itens">OO</a>
+                </li>
+                <li class="topicos__lista__item">
+                    <a href="#" class="topicos__lista__item__itens">Java</a>
+                </li>
+            </ul>
+        </section>
+        <section class="email">
+            <div class="email__div">
+            <h2 class="email__titulo">Fique por dentro das novidades!</h2>
+            <p class="email__texto">Atualizações de e-books, novos livros, promoções e outros.</p>
+            </div>
+            <input type="email" placeholder="Cadastre seu email" class="email__email">
+        </section>
+        <hr/>
+        <footer class="rodape">
+            <h2 class="rodape__titulo">Grupo Alura</h2>
+            <ul class="rodape__lista">
+                <li class="rodape__titulo2">Educação</li>
+                <li class="rodape__item">
+                    <img src="./img/CasaDoCodigo.svg">
+                    <a href="#" class="rodape__item__link">Casa do Codigo</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/Caelum.svg">
+                    <a href="#" class="rodape__item__link">Caelum</a>
+                </li>
+            </ul>
+            <ul class="rodape__lista">
+                <li class="rodape__titulo2">Educacao on-line</li>
+                <li class="rodape__item">
+                    <img src="./img/Alura.svg">
+                    <a href="#" class="rodape__item__link">Alura</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/AluraEmpresas.svg">
+                    <a href="#" class="rodape__item__link">Alura para Empresas</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/AluraLATAM.svg">
+                    <a href="#" class="rodape__item__link">Alura Latam</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/AluraStart.svg">
+                    <a href="#" class="rodape__item__link">Alura Start</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/MusicDot.svg">
+                    <a href="#" class="rodape__item__link">Music Dot</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/AluraLingua.svg">
+                    <a href="#" class="rodape__item__link">Alura Lingua</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/PM3.svg">
+                    <a href="#" class="rodape__item__link">PM3</a>
+                </li>
+            </ul>
+            <ul class="rodape__lista">
+                <li class="rodape__titulo2">Comunidade</li>
+                <li class="rodape__item">
+                    <img src="./img/HipstersJobs.svg">
+                    <a href="#" class="rodape__item__link">Hipster jobs</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/ScubaDev.svg">
+                    <a href="#" class="rodape__item__link">Scuba dev</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/LayersTech.svg">
+                    <a href="#" class="rodape__item__link">LayersTech</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/LikeABoss.svg">
+                    <a href="#" class="rodape__item__link">Like a Boss</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/CarreiraSemFronteira.svg">
+                    <a href="#" class="rodape__item__link">Carreira Sem Fronteira</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/HipstersTech.svg">
+                    <a href="#" class="rodape__item__link">Hipster tech</a>
+                </li>
+                <li class="rodape__item">
+                    <img src="./img/GUJ.svg">
+                    <a href="#" class="rodape__item__link">GUJ3</a>
+                </li>
+            </ul>
+        </footer>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script>
+        const swiper = new Swiper('.swiper', {
+        spaceBetween: 10,
+         slidesPerView: 3,
+        pagination: {
+    el: '.swiper-pagination',
+    type: 'bullets',
+  }
+});
+        </script>
+    </body>
+</html>
